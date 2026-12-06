@@ -1,12 +1,12 @@
 {
   "username": "RushiAgrawal2004",
-  "generated_at": "2026-12-05T19:10:57Z",
+  "generated_at": "2026-12-06T01:35:32Z",
   "range": {
-    "start": "2025-11-30",
-    "end": "2026-12-05"
+    "start": "2025-12-07",
+    "end": "2026-12-06"
   },
-  "total_contributions": 2005,
-  "active_days": 354,
+  "total_contributions": 1992,
+  "active_days": 347,
   "avg_per_active_day": 5.7,
   "current_streak": {
     "length": 141,
@@ -24,12 +24,8 @@
   },
   "monthly": [
     {
-      "month": "2025-11",
-      "total": 2
-    },
-    {
       "month": "2025-12",
-      "total": 93
+      "total": 81
     },
     {
       "month": "2026-01",
@@ -77,38 +73,10 @@
     },
     {
       "month": "2026-12",
-      "total": 8
+      "total": 9
     }
   ],
   "days": [
-    {
-      "date": "2025-11-30",
-      "count": 2
-    },
-    {
-      "date": "2025-12-01",
-      "count": 4
-    },
-    {
-      "date": "2025-12-02",
-      "count": 1
-    },
-    {
-      "date": "2025-12-03",
-      "count": 1
-    },
-    {
-      "date": "2025-12-04",
-      "count": 1
-    },
-    {
-      "date": "2025-12-05",
-      "count": 1
-    },
-    {
-      "date": "2025-12-06",
-      "count": 4
-    },
     {
       "date": "2025-12-07",
       "count": 3
@@ -1563,7 +1531,11 @@
     },
     {
       "date": "2026-12-05",
-      "count": 2
+      "count": 3
+    },
+    {
+      "date": "2026-12-06",
+      "count": 0
     }
   ]
 }
